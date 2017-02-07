@@ -23,3 +23,5 @@ The Host will be a library for Android applications that any application develop
 4. Put together physical Box using Raspberry Pis
 
 5. Test software by loading Box software on physical Box
+
+6. Replace library for host with a modified Android OS
