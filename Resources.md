@@ -28,3 +28,9 @@
 * [Relevant Classes](https://developer.android.com/reference/java/util/concurrent/package-summary.html)
 * [Multithreading] (https://developer.android.com/training/multiple-threads/index.html)
 
+#### Custom ROM of Android OS
+
+* [Tutorial](http://www.androidauthority.com/build-custom-android-rom-720453/)
+* [Classes to possibly modify](https://android.googlesource.com/platform/frameworks/base/+/master/core/java/android/bluetooth)
+
+
