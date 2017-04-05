@@ -26,11 +26,12 @@ BoxBlue Transfer Protocol
 
 | Type | Value |
 | -------- |:------:|
-| Text | 0x00 |
-| Image | 0x01
-| Audio | 0x02 |
-| Video | 0x03 |
-| Undefined | 0x04 - 0xFF |
+| Null | 0x00 |
+| Text | 0x01
+| Image | 0x02 |
+| Audio | 0x03 |
+| Video | 0x04
+| Undefined | 0x05 - 0xFF |
 
 
 
